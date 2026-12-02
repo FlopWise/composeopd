@@ -6,7 +6,7 @@ authors:
   - family-names: Li
     given-names: Runguo
     affiliation: University of Illinois Urbana-Champaign
-repository-code: "https://github.com/LiRunGuo/composeopd"
+repository-code: "https://github.com/FlopWise/composeopd"
 license: Apache-2.0
 keywords:
   - diffusion models

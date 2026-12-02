@@ -14,7 +14,7 @@ SITE = Path(__file__).resolve().parents[1]
 REPO = SITE.parent
 OUT = SITE / "home" / "data"
 
-REPO_URL = "https://github.com/LiRunGuo/composeopd"  # placeholder until the repository exists; set it here and in CITATION.cff
+REPO_URL = "https://github.com/FlopWise/composeopd"  # placeholder until the repository exists; set it here and in CITATION.cff
 TYPED = {
     # BibTeX year. The manuscript is a 2026 submission (the publication entry of the project page is dated 2026-11-16).
     "year": 2026,

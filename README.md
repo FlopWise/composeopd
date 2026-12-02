@@ -42,7 +42,7 @@ The tests and the toy study run on CPU. The setup script needs [uv](https://gith
 it pins the packages with `envs/locks/main.txt`.
 
 ```bash
-git clone https://github.com/LiRunGuo/composeopd && cd composeopd
+git clone https://github.com/FlopWise/composeopd && cd composeopd
 bash scripts/setup_main_env.sh
 .venv/bin/python -m pytest -q tests
 .venv/bin/python scripts/toy/run_gauss_compose.py --out runs/toy/toy_gauss_compose
@@ -78,7 +78,7 @@ from this repository.
   author = {Runguo Li},
   year   = {2026},
   note   = {Manuscript},
-  url    = {https://github.com/LiRunGuo/composeopd}
+  url    = {https://github.com/FlopWise/composeopd}
 }
 ```
 
