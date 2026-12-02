@@ -22,7 +22,7 @@
     <nav class="nav__links" aria-label="Sections">
       <a href="#method">Method</a><a href="#start">Start</a><a href="#results">Results</a><a href="#samples">Samples</a><a href="#cite">Cite</a>
     </nav>
-    <a class="btn btn--ghost btn--s" data-href="repoUrl" href="https://github.com/ORG/composeopd">GitHub</a>
+    <a class="btn btn--ghost btn--s" data-href="repoUrl" href="https://github.com/LiRunGuo/composeopd">GitHub</a>
   </div>
 </header>
 
@@ -35,7 +35,7 @@
     <p class="hero__sub">ComposeOPD distills a composed target: the velocity of a receiver model plus weighted velocity deltas of
       the other models on the same backbone. Sampling that target previews the student, so the weights are chosen before any training.</p>
     <p class="hero__cta">
-      <a class="btn btn--acc" data-href="repoUrl" href="https://github.com/ORG/composeopd">Open on GitHub</a>
+      <a class="btn btn--acc" data-href="repoUrl" href="https://github.com/LiRunGuo/composeopd">Open on GitHub</a>
       <a class="btn btn--ghost" href="#start">Quick start</a>
       <a class="qlink" href="#results">Results</a>
       <a class="qlink" href="#samples">Samples</a>
@@ -67,7 +67,7 @@
         <dt>Δ<sub>k</sub></dt><dd>the delta of donor k: its velocity minus the backbone's</dd>
         <dt>Γ</dt><dd>the weights; Γ = I is routing, one donor at a time is task arithmetic, and convex rows mix donors</dd>
       </dl>
-      <a class="ev" data-href-file="opd/compose_target.py" href="https://github.com/ORG/composeopd/blob/main/opd/compose_target.py">opd/compose_target.py</a>
+      <a class="ev" data-href-file="opd/compose_target.py" href="https://github.com/LiRunGuo/composeopd/blob/main/opd/compose_target.py">opd/compose_target.py</a>
     </div>
     <figure class="card fig">
       <a href="media/method.png"><img src="media/method.png" alt="Figure 2 of the paper. (a) The composed target from the base velocity, the experts and a published student through Γ. (b) Screening of the weights by sampling, before training. (c) On-policy distillation to the composed target. (d) The preview of the trained students against their teachers."></a>
@@ -75,11 +75,11 @@
     </figure>
     <div class="bento bento--3">
       <div class="card"><p class="cardlabel">Screen before training</p><p>Sampling the composed target costs a small fraction of training a student. An OPD student learns to reproduce its target, so the samples preview it.</p>
-        <a class="ev" data-href-file="scripts/sd3/select_gamma.py" href="https://github.com/ORG/composeopd/blob/main/scripts/sd3/select_gamma.py">scripts/sd3/select_gamma.py</a></div>
+        <a class="ev" data-href-file="scripts/sd3/select_gamma.py" href="https://github.com/LiRunGuo/composeopd/blob/main/scripts/sd3/select_gamma.py">scripts/sd3/select_gamma.py</a></div>
       <div class="card"><p class="cardlabel">Published models as teachers</p><p>Any model on the backbone can be a teacher, including a published student, without its training data or rewards.</p>
-        <a class="ev" data-href-file="scripts/sd3/compose_sample.py" href="https://github.com/ORG/composeopd/blob/main/scripts/sd3/compose_sample.py">scripts/sd3/compose_sample.py</a></div>
+        <a class="ev" data-href-file="scripts/sd3/compose_sample.py" href="https://github.com/LiRunGuo/composeopd/blob/main/scripts/sd3/compose_sample.py">scripts/sd3/compose_sample.py</a></div>
       <div class="card"><p class="cardlabel">Additive composition is not exact</p><p>It is exact only in special cases, so the safe weights depend on the teacher set and its guidance scale.</p>
-        <a class="ev" data-href-file="docs/reproduce.md" href="https://github.com/ORG/composeopd/blob/main/docs/reproduce.md">docs/reproduce.md</a></div>
+        <a class="ev" data-href-file="docs/reproduce.md" href="https://github.com/LiRunGuo/composeopd/blob/main/docs/reproduce.md">docs/reproduce.md</a></div>
     </div>
   </div>
 </section>
@@ -93,7 +93,7 @@
       <div class="term">
         <span class="term__k">For you</span>
         <button type="button" class="tbtn" data-copy="cmd-start" aria-label="Copy the commands">copy</button>
-<pre class="term__body" id="cmd-start"><code>git clone https://github.com/ORG/composeopd &amp;&amp; cd composeopd
+<pre class="term__body" id="cmd-start"><code>git clone https://github.com/LiRunGuo/composeopd &amp;&amp; cd composeopd
 bash scripts/setup_main_env.sh
 .venv/bin/python -m pytest -q tests
 .venv/bin/python scripts/toy/run_gauss_compose.py --out runs/toy/toy_gauss_compose</code></pre>
@@ -101,7 +101,7 @@ bash scripts/setup_main_env.sh
       <div class="term">
         <span class="term__k">For your agent</span>
         <button type="button" class="tbtn" data-copy="cmd-agent" aria-label="Copy the instruction">copy</button>
-<pre class="term__body" id="cmd-agent"><code>Reproduce the toy study of Section 3 of github.com/ORG/composeopd. Follow docs/reproduce.md and report each number against the paper.</code></pre>
+<pre class="term__body" id="cmd-agent"><code>Reproduce the toy study of Section 3 of github.com/LiRunGuo/composeopd. Follow docs/reproduce.md and report each number against the paper.</code></pre>
       </div>
     </div>
   </div>
@@ -113,7 +113,7 @@ bash scripts/setup_main_env.sh
     <h2 class="sh__h" id="results-h">The composed student has the highest OCR accuracy in the table, and a judge prefers it to each published model.</h2>
     <p class="sh__lead">All five models on the test prompts, under one protocol. Bold marks the highest value of each column.</p>
     <div class="tblwrap" data-table="main"></div>
-    <p class="note">Evidence: <a class="ev" data-href-file="results/main_table.json" href="https://github.com/ORG/composeopd/blob/main/results/main_table.json">results/main_table.json</a></p>
+    <p class="note">Evidence: <a class="ev" data-href-file="results/main_table.json" href="https://github.com/LiRunGuo/composeopd/blob/main/results/main_table.json">results/main_table.json</a></p>
     <div class="card judge">
       <p class="cardlabel">Held-out judge</p>
       <p>Win rate of ComposeOPD against each published model, judged by Qwen3-VL-32B on the test prompts (0.5 is a tie). The win rates range from <span data-v="judge_min"></span> to <span data-v="judge_max"></span>.</p>
@@ -127,7 +127,7 @@ bash scripts/setup_main_env.sh
       <figcaption>Changes measured on composed teachers against the same changes in the trained students (paper Figure 5): (a) image-quality rewards, Spearman <span data-v="quality"></span> over <span data-v="nQuality"></span> cells; (b) GenEval and OCR, Spearman <span data-v="accuracy"></span> over <span data-v="nAccuracy"></span> cells. Click for the full size.</figcaption>
     </figure>
     <p class="note">Spearman <span data-v="spearman"></span> over <span data-v="nComparisons"></span> comparisons of <span data-v="nChanges"></span> distinct changes of Γ; the image-quality rewards alone, <span data-v="quality"></span>; <span data-v="prospective"></span> on the <span data-v="nProspective"></span> compositions trained after the rule was fixed.
-      Evidence: <a class="ev" data-href-file="results/preview_summary.json" href="https://github.com/ORG/composeopd/blob/main/results/preview_summary.json">results/preview_summary.json</a></p>
+      Evidence: <a class="ev" data-href-file="results/preview_summary.json" href="https://github.com/LiRunGuo/composeopd/blob/main/results/preview_summary.json">results/preview_summary.json</a></p>
   </div>
 </section>
 
@@ -150,15 +150,15 @@ bash scripts/setup_main_env.sh
       <button type="button" class="tbtn" data-copy="bibtex" aria-label="Copy BibTeX">copy</button>
 <pre class="term__body" id="bibtex"><code data-bib></code></pre>
     </div>
-    <p class="note">The same information is in the repository's <a class="ev" data-href-file="CITATION.cff" href="https://github.com/ORG/composeopd/blob/main/CITATION.cff">CITATION.cff</a>.</p>
+    <p class="note">The same information is in the repository's <a class="ev" data-href-file="CITATION.cff" href="https://github.com/LiRunGuo/composeopd/blob/main/CITATION.cff">CITATION.cff</a>.</p>
   </div>
 </section>
 </main>
 
 <footer class="foot">
   <div class="wrap">
-    <a data-href="repoUrl" href="https://github.com/ORG/composeopd">GitHub</a> · <a href="#method">Method</a> · <a href="#results">Results</a> · <a href="#cite">Cite</a> ·
-    License: not yet chosen · Data from commit <code data-v="commit"></code>
+    <a data-href="repoUrl" href="https://github.com/LiRunGuo/composeopd">GitHub</a> · <a href="#method">Method</a> · <a href="#results">Results</a> · <a href="#cite">Cite</a> ·
+    License: <a href="https://github.com/LiRunGuo/composeopd/blob/main/LICENSE">Apache-2.0</a> · Data from commit <code data-v="commit"></code>
   </div>
 </footer>
 
