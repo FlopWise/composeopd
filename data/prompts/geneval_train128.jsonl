@@ -1,0 +1,128 @@
+{"tag": "counting", "include": [{"class": "fork", "count": 3}], "exclude": [{"class": "fork", "count": 4}], "prompt": "a photo of three forks"}
+{"tag": "two_object", "include": [{"class": "vase", "count": 1}, {"class": "knife", "count": 1}], "prompt": "a photo of a vase and a knife"}
+{"tag": "two_object", "include": [{"class": "apple", "count": 1}, {"class": "boat", "count": 1}], "prompt": "a photo of an apple and a boat"}
+{"tag": "color_attr", "include": [{"class": "skateboard", "count": 1, "color": "purple"}, {"class": "book", "count": 1, "color": "yellow"}], "prompt": "a photo of a purple skateboard and a yellow book"}
+{"tag": "position", "include": [{"class": "spoon", "count": 1}, {"class": "hot dog", "count": 1, "position": ["below", 0]}], "prompt": "a photo of a hot dog below a spoon"}
+{"tag": "counting", "include": [{"class": "potted plant", "count": 3}], "exclude": [{"class": "potted plant", "count": 4}], "prompt": "a photo of three potted plants"}
+{"tag": "counting", "include": [{"class": "elephant", "count": 2}], "exclude": [{"class": "elephant", "count": 3}], "prompt": "a photo of two elephants"}
+{"tag": "position", "include": [{"class": "surfboard", "count": 1}, {"class": "pizza", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a pizza above a surfboard"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 4}], "exclude": [{"class": "bottle", "count": 5}], "prompt": "a photo of four bottles"}
+{"tag": "color_attr", "include": [{"class": "broccoli", "count": 1, "color": "green"}, {"class": "bench", "count": 1, "color": "red"}], "prompt": "a photo of a green broccoli and a red bench"}
+{"tag": "position", "include": [{"class": "surfboard", "count": 1}, {"class": "dining table", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a dining table above a surfboard"}
+{"tag": "color_attr", "include": [{"class": "fire hydrant", "count": 1, "color": "blue"}, {"class": "bus", "count": 1, "color": "black"}], "prompt": "a photo of a blue fire hydrant and a black bus"}
+{"tag": "colors", "include": [{"class": "sports ball", "count": 1, "color": "orange"}], "prompt": "a photo of an orange sports ball"}
+{"tag": "position", "include": [{"class": "tv", "count": 1}, {"class": "truck", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a truck above a tv"}
+{"tag": "position", "include": [{"class": "bird", "count": 1}, {"class": "wine glass", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a wine glass above a bird"}
+{"tag": "position", "include": [{"class": "couch", "count": 1}, {"class": "bottle", "count": 1, "position": ["below", 0]}], "prompt": "a photo of a bottle below a couch"}
+{"tag": "position", "include": [{"class": "cake", "count": 1}, {"class": "backpack", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a backpack above a cake"}
+{"tag": "color_attr", "include": [{"class": "traffic light", "count": 1, "color": "orange"}, {"class": "dog", "count": 1, "color": "blue"}], "prompt": "a photo of an orange traffic light and a blue dog"}
+{"tag": "position", "include": [{"class": "snowboard", "count": 1}, {"class": "airplane", "count": 1, "position": ["below", 0]}], "prompt": "a photo of an airplane below a snowboard"}
+{"tag": "two_object", "include": [{"class": "toothbrush", "count": 1}, {"class": "microwave", "count": 1}], "prompt": "a photo of a toothbrush and a microwave"}
+{"tag": "counting", "include": [{"class": "potted plant", "count": 2}], "exclude": [{"class": "potted plant", "count": 3}], "prompt": "a photo of two potted plants"}
+{"tag": "color_attr", "include": [{"class": "kite", "count": 1, "color": "red"}, {"class": "truck", "count": 1, "color": "white"}], "prompt": "a photo of a red kite and a white truck"}
+{"tag": "color_attr", "include": [{"class": "stop sign", "count": 1, "color": "white"}, {"class": "suitcase", "count": 1, "color": "blue"}], "prompt": "a photo of a white stop sign and a blue suitcase"}
+{"tag": "position", "include": [{"class": "truck", "count": 1}, {"class": "elephant", "count": 1, "position": ["below", 0]}], "prompt": "a photo of an elephant below a truck"}
+{"tag": "counting", "include": [{"class": "cat", "count": 2}], "exclude": [{"class": "cat", "count": 3}], "prompt": "a photo of two cats"}
+{"tag": "counting", "include": [{"class": "chair", "count": 3}], "exclude": [{"class": "chair", "count": 4}], "prompt": "a photo of three chairs"}
+{"tag": "position", "include": [{"class": "potted plant", "count": 1}, {"class": "zebra", "count": 1, "position": ["below", 0]}], "prompt": "a photo of a zebra below a potted plant"}
+{"tag": "position", "include": [{"class": "laptop", "count": 1}, {"class": "potted plant", "count": 1, "position": ["below", 0]}], "prompt": "a photo of a potted plant below a laptop"}
+{"tag": "position", "include": [{"class": "sheep", "count": 1}, {"class": "handbag", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a handbag above a sheep"}
+{"tag": "counting", "include": [{"class": "bench", "count": 2}], "exclude": [{"class": "bench", "count": 3}], "prompt": "a photo of two benchs"}
+{"tag": "position", "include": [{"class": "sports ball", "count": 1}, {"class": "dining table", "count": 1, "position": ["below", 0]}], "prompt": "a photo of a dining table below a sports ball"}
+{"tag": "position", "include": [{"class": "stop sign", "count": 1}, {"class": "spoon", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a spoon right of a stop sign"}
+{"tag": "colors", "include": [{"class": "cell phone", "count": 1, "color": "white"}], "prompt": "a photo of a white cell phone"}
+{"tag": "position", "include": [{"class": "fire hydrant", "count": 1}, {"class": "bus", "count": 1, "position": ["below", 0]}], "prompt": "a photo of a bus below a fire hydrant"}
+{"tag": "color_attr", "include": [{"class": "boat", "count": 1, "color": "white"}, {"class": "microwave", "count": 1, "color": "pink"}], "prompt": "a photo of a white boat and a pink microwave"}
+{"tag": "color_attr", "include": [{"class": "carrot", "count": 1, "color": "brown"}, {"class": "pizza", "count": 1, "color": "pink"}], "prompt": "a photo of a brown carrot and a pink pizza"}
+{"tag": "two_object", "include": [{"class": "baseball glove", "count": 1}, {"class": "broccoli", "count": 1}], "prompt": "a photo of a baseball glove and a broccoli"}
+{"tag": "position", "include": [{"class": "orange", "count": 1}, {"class": "scissors", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a scissors left of an orange"}
+{"tag": "color_attr", "include": [{"class": "book", "count": 1, "color": "orange"}, {"class": "kite", "count": 1, "color": "black"}], "prompt": "a photo of an orange book and a black kite"}
+{"tag": "two_object", "include": [{"class": "donut", "count": 1}, {"class": "book", "count": 1}], "prompt": "a photo of a donut and a book"}
+{"tag": "position", "include": [{"class": "vase", "count": 1}, {"class": "skis", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a skis left of a vase"}
+{"tag": "color_attr", "include": [{"class": "cow", "count": 1, "color": "orange"}, {"class": "sink", "count": 1, "color": "brown"}], "prompt": "a photo of an orange cow and a brown sink"}
+{"tag": "position", "include": [{"class": "backpack", "count": 1}, {"class": "refrigerator", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a refrigerator right of a backpack"}
+{"tag": "position", "include": [{"class": "horse", "count": 1}, {"class": "cat", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a cat right of a horse"}
+{"tag": "position", "include": [{"class": "potted plant", "count": 1}, {"class": "sink", "count": 1, "position": ["below", 0]}], "prompt": "a photo of a sink below a potted plant"}
+{"tag": "position", "include": [{"class": "suitcase", "count": 1}, {"class": "stop sign", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a stop sign right of a suitcase"}
+{"tag": "counting", "include": [{"class": "scissors", "count": 4}], "exclude": [{"class": "scissors", "count": 5}], "prompt": "a photo of four scissorses"}
+{"tag": "color_attr", "include": [{"class": "donut", "count": 1, "color": "brown"}, {"class": "sheep", "count": 1, "color": "pink"}], "prompt": "a photo of a brown donut and a pink sheep"}
+{"tag": "counting", "include": [{"class": "cake", "count": 4}], "exclude": [{"class": "cake", "count": 5}], "prompt": "a photo of four cakes"}
+{"tag": "color_attr", "include": [{"class": "cup", "count": 1, "color": "green"}, {"class": "baseball glove", "count": 1, "color": "red"}], "prompt": "a photo of a green cup and a red baseball glove"}
+{"tag": "counting", "include": [{"class": "tv", "count": 3}], "exclude": [{"class": "tv", "count": 4}], "prompt": "a photo of three tvs"}
+{"tag": "counting", "include": [{"class": "chair", "count": 2}], "exclude": [{"class": "chair", "count": 3}], "prompt": "a photo of two chairs"}
+{"tag": "position", "include": [{"class": "horse", "count": 1}, {"class": "car", "count": 1, "position": ["below", 0]}], "prompt": "a photo of a car below a horse"}
+{"tag": "position", "include": [{"class": "apple", "count": 1}, {"class": "bottle", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a bottle left of an apple"}
+{"tag": "counting", "include": [{"class": "airplane", "count": 3}], "exclude": [{"class": "airplane", "count": 4}], "prompt": "a photo of three airplanes"}
+{"tag": "counting", "include": [{"class": "knife", "count": 3}], "exclude": [{"class": "knife", "count": 4}], "prompt": "a photo of three knifes"}
+{"tag": "position", "include": [{"class": "airplane", "count": 1}, {"class": "kite", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a kite left of an airplane"}
+{"tag": "counting", "include": [{"class": "couch", "count": 2}], "exclude": [{"class": "couch", "count": 3}], "prompt": "a photo of two couchs"}
+{"tag": "counting", "include": [{"class": "parking meter", "count": 3}], "exclude": [{"class": "parking meter", "count": 4}], "prompt": "a photo of three parking meters"}
+{"tag": "color_attr", "include": [{"class": "car", "count": 1, "color": "yellow"}, {"class": "oven", "count": 1, "color": "white"}], "prompt": "a photo of a yellow car and a white oven"}
+{"tag": "colors", "include": [{"class": "tennis racket", "count": 1, "color": "orange"}], "prompt": "a photo of an orange tennis racket"}
+{"tag": "counting", "include": [{"class": "elephant", "count": 2}], "exclude": [{"class": "elephant", "count": 3}], "prompt": "a photo of two elephants"}
+{"tag": "position", "include": [{"class": "knife", "count": 1}, {"class": "parking meter", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a parking meter left of a knife"}
+{"tag": "color_attr", "include": [{"class": "apple", "count": 1, "color": "purple"}, {"class": "laptop", "count": 1, "color": "orange"}], "prompt": "a photo of a purple apple and an orange laptop"}
+{"tag": "counting", "include": [{"class": "toothbrush", "count": 4}], "exclude": [{"class": "toothbrush", "count": 5}], "prompt": "a photo of four toothbrushs"}
+{"tag": "counting", "include": [{"class": "toaster", "count": 2}], "exclude": [{"class": "toaster", "count": 3}], "prompt": "a photo of two toasters"}
+{"tag": "two_object", "include": [{"class": "baseball glove", "count": 1}, {"class": "surfboard", "count": 1}], "prompt": "a photo of a baseball glove and a surfboard"}
+{"tag": "counting", "include": [{"class": "tv remote", "count": 3}], "exclude": [{"class": "tv remote", "count": 4}], "prompt": "a photo of three tv remotes"}
+{"tag": "counting", "include": [{"class": "bicycle", "count": 3}], "exclude": [{"class": "bicycle", "count": 4}], "prompt": "a photo of three bicycles"}
+{"tag": "color_attr", "include": [{"class": "donut", "count": 1, "color": "blue"}, {"class": "handbag", "count": 1, "color": "green"}], "prompt": "a photo of a blue donut and a green handbag"}
+{"tag": "position", "include": [{"class": "couch", "count": 1}, {"class": "bowl", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a bowl right of a couch"}
+{"tag": "color_attr", "include": [{"class": "bowl", "count": 1, "color": "green"}, {"class": "sink", "count": 1, "color": "white"}], "prompt": "a photo of a green bowl and a white sink"}
+{"tag": "position", "include": [{"class": "couch", "count": 1}, {"class": "umbrella", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of an umbrella left of a couch"}
+{"tag": "position", "include": [{"class": "cow", "count": 1}, {"class": "spoon", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a spoon above a cow"}
+{"tag": "position", "include": [{"class": "scissors", "count": 1}, {"class": "airplane", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of an airplane left of a scissors"}
+{"tag": "counting", "include": [{"class": "cat", "count": 3}], "exclude": [{"class": "cat", "count": 4}], "prompt": "a photo of three cats"}
+{"tag": "counting", "include": [{"class": "cat", "count": 4}], "exclude": [{"class": "cat", "count": 5}], "prompt": "a photo of four cats"}
+{"tag": "position", "include": [{"class": "pizza", "count": 1}, {"class": "knife", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a knife left of a pizza"}
+{"tag": "position", "include": [{"class": "knife", "count": 1}, {"class": "microwave", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a microwave left of a knife"}
+{"tag": "counting", "include": [{"class": "stop sign", "count": 3}], "exclude": [{"class": "stop sign", "count": 4}], "prompt": "a photo of three stop signs"}
+{"tag": "color_attr", "include": [{"class": "sports ball", "count": 1, "color": "brown"}, {"class": "fork", "count": 1, "color": "black"}], "prompt": "a photo of a brown sports ball and a black fork"}
+{"tag": "position", "include": [{"class": "sink", "count": 1}, {"class": "bench", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a bench right of a sink"}
+{"tag": "position", "include": [{"class": "hair drier", "count": 1}, {"class": "broccoli", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a broccoli above a hair drier"}
+{"tag": "color_attr", "include": [{"class": "bench", "count": 1, "color": "pink"}, {"class": "cake", "count": 1, "color": "purple"}], "prompt": "a photo of a pink bench and a purple cake"}
+{"tag": "position", "include": [{"class": "traffic light", "count": 1}, {"class": "hot dog", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a hot dog above a traffic light"}
+{"tag": "position", "include": [{"class": "apple", "count": 1}, {"class": "skateboard", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a skateboard right of an apple"}
+{"tag": "counting", "include": [{"class": "hair drier", "count": 3}], "exclude": [{"class": "hair drier", "count": 4}], "prompt": "a photo of three hair driers"}
+{"tag": "position", "include": [{"class": "oven", "count": 1}, {"class": "hot dog", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a hot dog left of an oven"}
+{"tag": "position", "include": [{"class": "bench", "count": 1}, {"class": "giraffe", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a giraffe above a bench"}
+{"tag": "position", "include": [{"class": "frisbee", "count": 1}, {"class": "fork", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a fork above a frisbee"}
+{"tag": "colors", "include": [{"class": "spoon", "count": 1, "color": "orange"}], "prompt": "a photo of an orange spoon"}
+{"tag": "counting", "include": [{"class": "bowl", "count": 3}], "exclude": [{"class": "bowl", "count": 4}], "prompt": "a photo of three bowls"}
+{"tag": "position", "include": [{"class": "stop sign", "count": 1}, {"class": "backpack", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a backpack right of a stop sign"}
+{"tag": "two_object", "include": [{"class": "chair", "count": 1}, {"class": "dog", "count": 1}], "prompt": "a photo of a chair and a dog"}
+{"tag": "position", "include": [{"class": "vase", "count": 1}, {"class": "baseball bat", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a baseball bat right of a vase"}
+{"tag": "counting", "include": [{"class": "surfboard", "count": 4}], "exclude": [{"class": "surfboard", "count": 5}], "prompt": "a photo of four surfboards"}
+{"tag": "position", "include": [{"class": "frisbee", "count": 1}, {"class": "wine glass", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a wine glass above a frisbee"}
+{"tag": "counting", "include": [{"class": "stop sign", "count": 3}], "exclude": [{"class": "stop sign", "count": 4}], "prompt": "a photo of three stop signs"}
+{"tag": "position", "include": [{"class": "cup", "count": 1}, {"class": "elephant", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of an elephant right of a cup"}
+{"tag": "position", "include": [{"class": "backpack", "count": 1}, {"class": "cell phone", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a cell phone right of a backpack"}
+{"tag": "counting", "include": [{"class": "dining table", "count": 2}], "exclude": [{"class": "dining table", "count": 3}], "prompt": "a photo of two dining tables"}
+{"tag": "position", "include": [{"class": "spoon", "count": 1}, {"class": "frisbee", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a frisbee above a spoon"}
+{"tag": "position", "include": [{"class": "apple", "count": 1}, {"class": "dining table", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a dining table right of an apple"}
+{"tag": "counting", "include": [{"class": "cat", "count": 3}], "exclude": [{"class": "cat", "count": 4}], "prompt": "a photo of three cats"}
+{"tag": "colors", "include": [{"class": "skateboard", "count": 1, "color": "yellow"}], "prompt": "a photo of a yellow skateboard"}
+{"tag": "counting", "include": [{"class": "bowl", "count": 3}], "exclude": [{"class": "bowl", "count": 4}], "prompt": "a photo of three bowls"}
+{"tag": "counting", "include": [{"class": "cell phone", "count": 4}], "exclude": [{"class": "cell phone", "count": 5}], "prompt": "a photo of four cell phones"}
+{"tag": "position", "include": [{"class": "vase", "count": 1}, {"class": "horse", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a horse right of a vase"}
+{"tag": "position", "include": [{"class": "fire hydrant", "count": 1}, {"class": "microwave", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a microwave right of a fire hydrant"}
+{"tag": "color_attr", "include": [{"class": "truck", "count": 1, "color": "orange"}, {"class": "frisbee", "count": 1, "color": "brown"}], "prompt": "a photo of an orange truck and a brown frisbee"}
+{"tag": "counting", "include": [{"class": "broccoli", "count": 3}], "exclude": [{"class": "broccoli", "count": 4}], "prompt": "a photo of three broccolis"}
+{"tag": "two_object", "include": [{"class": "kite", "count": 1}, {"class": "bird", "count": 1}], "prompt": "a photo of a kite and a bird"}
+{"tag": "position", "include": [{"class": "wine glass", "count": 1}, {"class": "toaster", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a toaster above a wine glass"}
+{"tag": "counting", "include": [{"class": "toothbrush", "count": 4}], "exclude": [{"class": "toothbrush", "count": 5}], "prompt": "a photo of four toothbrushs"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 4}], "exclude": [{"class": "bottle", "count": 5}], "prompt": "a photo of four bottles"}
+{"tag": "position", "include": [{"class": "kite", "count": 1}, {"class": "car", "count": 1, "position": ["below", 0]}], "prompt": "a photo of a car below a kite"}
+{"tag": "position", "include": [{"class": "laptop", "count": 1}, {"class": "person", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a person left of a laptop"}
+{"tag": "color_attr", "include": [{"class": "toilet", "count": 1, "color": "brown"}, {"class": "dog", "count": 1, "color": "yellow"}], "prompt": "a photo of a brown toilet and a yellow dog"}
+{"tag": "position", "include": [{"class": "elephant", "count": 1}, {"class": "apple", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of an apple right of an elephant"}
+{"tag": "two_object", "include": [{"class": "sandwich", "count": 1}, {"class": "surfboard", "count": 1}], "prompt": "a photo of a sandwich and a surfboard"}
+{"tag": "position", "include": [{"class": "carrot", "count": 1}, {"class": "cup", "count": 1, "position": ["right of", 0]}], "prompt": "a photo of a cup right of a carrot"}
+{"tag": "counting", "include": [{"class": "computer keyboard", "count": 2}], "exclude": [{"class": "computer keyboard", "count": 3}], "prompt": "a photo of two computer keyboards"}
+{"tag": "counting", "include": [{"class": "cup", "count": 2}], "exclude": [{"class": "cup", "count": 3}], "prompt": "a photo of two cups"}
+{"tag": "position", "include": [{"class": "broccoli", "count": 1}, {"class": "motorcycle", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a motorcycle left of a broccoli"}
+{"tag": "position", "include": [{"class": "dog", "count": 1}, {"class": "backpack", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of a backpack left of a dog"}
+{"tag": "position", "include": [{"class": "bird", "count": 1}, {"class": "orange", "count": 1, "position": ["left of", 0]}], "prompt": "a photo of an orange left of a bird"}
+{"tag": "position", "include": [{"class": "spoon", "count": 1}, {"class": "carrot", "count": 1, "position": ["above", 0]}], "prompt": "a photo of a carrot above a spoon"}
+{"tag": "counting", "include": [{"class": "airplane", "count": 4}], "exclude": [{"class": "airplane", "count": 5}], "prompt": "a photo of four airplanes"}

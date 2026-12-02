@@ -1,0 +1,107 @@
+{
+ "source": "Table 4 of the paper (test prompts, means over prompts; GenEval, OCR and PickScore over the test prompts of each domain). Values transcribed from paper/cvpr/sec/4_exp.tex (tab:all) and checked against scripts/release/showcase_data.py.",
+ "columns": [
+  {
+   "key": "name",
+   "label": "Model"
+  },
+  {
+   "key": "geneval",
+   "label": "GenEval"
+  },
+  {
+   "key": "ocr",
+   "label": "OCR"
+  },
+  {
+   "key": "ocr_second_reader",
+   "label": "OCR (2nd reader)"
+  },
+  {
+   "key": "pickscore",
+   "label": "PickScore"
+  },
+  {
+   "key": "pickscore_ocr_prompts",
+   "label": "PickScore, OCR prompts"
+  },
+  {
+   "key": "unifiedreward_ocr_prompts",
+   "label": "UnifiedReward, OCR prompts"
+  },
+  {
+   "key": "hpsv2_drawbench",
+   "label": "HPSv2.1, DrawBench"
+  },
+  {
+   "key": "lpips_geneval_prompts",
+   "label": "LPIPS diversity, GenEval prompts"
+  }
+ ],
+ "rows": [
+  {
+   "name": "DiffusionOPD student",
+   "geneval": 0.944,
+   "ocr": 0.949,
+   "ocr_second_reader": 0.969,
+   "pickscore": 23.75,
+   "pickscore_ocr_prompts": 22.36,
+   "unifiedreward_ocr_prompts": 3.59,
+   "hpsv2_drawbench": 0.338,
+   "lpips_geneval_prompts": 0.318
+  },
+  {
+   "name": "Self-OPD",
+   "geneval": 0.981,
+   "ocr": 0.95,
+   "ocr_second_reader": 0.978,
+   "pickscore": 22.78,
+   "pickscore_ocr_prompts": 24.46,
+   "unifiedreward_ocr_prompts": 4.02,
+   "hpsv2_drawbench": 0.316,
+   "lpips_geneval_prompts": 0.344
+  },
+  {
+   "name": "DreOPD",
+   "geneval": 0.957,
+   "ocr": 0.944,
+   "ocr_second_reader": 0.966,
+   "pickscore": 23.75,
+   "pickscore_ocr_prompts": 22.21,
+   "unifiedreward_ocr_prompts": 3.58,
+   "hpsv2_drawbench": 0.349,
+   "lpips_geneval_prompts": 0.286
+  },
+  {
+   "name": "Flow-OPD",
+   "geneval": 0.901,
+   "ocr": 0.934,
+   "ocr_second_reader": 0.945,
+   "pickscore": 22.79,
+   "pickscore_ocr_prompts": 23.31,
+   "unifiedreward_ocr_prompts": 3.95,
+   "hpsv2_drawbench": 0.306,
+   "lpips_geneval_prompts": 0.517
+  },
+  {
+   "name": "ComposeOPD (ours)",
+   "geneval": 0.973,
+   "ocr": 0.962,
+   "ocr_second_reader": 0.981,
+   "pickscore": 23.79,
+   "pickscore_ocr_prompts": 23.97,
+   "unifiedreward_ocr_prompts": 4.03,
+   "hpsv2_drawbench": 0.338,
+   "lpips_geneval_prompts": 0.348
+  }
+ ],
+ "judge_win_rate_of_composeopd": {
+  "source": "Table 3 of the paper (sec/4_exp.tex tab:zoo, judge column, test prompts): win rate of ComposeOPD against each model, Qwen3-VL-32B judge in both image orders, 95% paired bootstrap interval in the paper.",
+  "values": {
+   "DiffusionOPD student": 0.698,
+   "Self-OPD": 0.586,
+   "DreOPD": 0.639,
+   "Flow-OPD": 0.751
+  }
+ }
+}

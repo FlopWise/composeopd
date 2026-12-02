@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ComposeOPD · One student from every model on a backbone, screened before training</title>
+<meta name="description" content="ComposeOPD distills a composed target built from the models on one diffusion backbone and screens the composition weights by sampling before any training.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ComposeOPD">
+<meta property="og:description" content="Distill one student from every model on a diffusion backbone, with the mix screened before training.">
+<meta property="og:image" content="media/teaser.png">
+<link rel="icon" type="image/svg+xml" href="brand/favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="lockup" href="#top">ComposeOPD</a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#method">Method</a><a href="#start">Start</a><a href="#results">Results</a><a href="#samples">Samples</a><a href="#cite">Cite</a>
+    </nav>
+    <a class="btn btn--ghost btn--s" data-href="repoUrl" href="#">GitHub</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="wrap">
+    <p class="eyebrow">Manuscript · 2026 · On-policy distillation · Text-to-image</p>
+    <h1 class="hero__h" id="hero-h">Distill one student from every model on a backbone, with the mix screened before training.</h1>
+    <p class="hero__sub">ComposeOPD distills a composed target: the velocity of a receiver model plus weighted velocity deltas of
+      the other models on the same backbone. Sampling that target previews the student, so the weights are chosen before any training.</p>
+    <p class="hero__cta">
+      <a class="btn btn--acc" data-href="repoUrl" href="#">Open on GitHub</a>
+      <a class="btn btn--ghost" href="#start">Quick start</a>
+      <a class="qlink" href="#results">Results</a>
+      <a class="qlink" href="#samples">Samples</a>
+    </p>
+    <ol class="pillars">
+      <li><b data-v="spearman"></b> Spearman rank correlation between the preview and the trained students, over <span data-v="nComparisons"></span> comparisons</li>
+      <li><b data-v="prospective"></b> on <span data-v="nProspective"></span> compositions trained after the screen was fixed</li>
+      <li><b data-v="ours_ocr"></b> OCR accuracy, the highest of the <span data-v="nModels"></span> models in the results table</li>
+    </ol>
+    <figure class="hero__fig">
+      <a href="media/teaser.png"><img src="media/teaser.png" alt="Figure 1 of the paper. (a) The composed target and its weights in Γ, selected before training. (b) The composed student against published OPD students: PickScore on PickScore prompts against the mean of GenEval and OCR accuracy, with the judge win rate of each model in brackets."></a>
+      <figcaption>Figure 1 of the paper. Click for the full size.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="method" aria-labelledby="method-h">
+  <div class="wrap">
+    <p class="eyebrow"><span>01</span>Method</p>
+    <h2 class="sh__h" id="method-h">One target that covers routing, task arithmetic, mixing and extrapolation.</h2>
+    <p class="sh__lead">The composed velocity is the base velocity plus donor deltas, each weighted by one entry of the matrix Γ.</p>
+    <div class="card eq-card">
+      <p class="eq" aria-label="v Γ equals v b plus Γ r r times Δ r plus the sum over k not equal to r of Γ r k times Δ k">
+        v<sub>Γ</sub> = v<sub>b</sub> + Γ<sub>rr</sub>&thinsp;Δ<sub>r</sub> + Σ<sub>k≠r</sub> Γ<sub>rk</sub>&thinsp;Δ<sub>k</sub>
+      </p>
+      <dl class="gloss">
+        <dt>v<sub>b</sub></dt><dd>the velocity of the backbone, the common starting point</dd>
+        <dt>r</dt><dd>the receiver, the model whose quality the student keeps</dd>
+        <dt>Δ<sub>k</sub></dt><dd>the delta of donor k: its velocity minus the backbone's</dd>
+        <dt>Γ</dt><dd>the weights; Γ = I is routing, one donor at a time is task arithmetic, and convex rows mix donors</dd>
+      </dl>
+      <a class="ev" data-href-file="opd/compose_target.py" href="#">opd/compose_target.py</a>
+    </div>
+    <figure class="card fig">
+      <a href="media/method.png"><img src="media/method.png" alt="Figure 2 of the paper. (a) The composed target from the base velocity, the experts and a published student through Γ. (b) Screening of the weights by sampling, before training. (c) On-policy distillation to the composed target. (d) The preview of the trained students against their teachers."></a>
+      <figcaption>Method overview from the paper (Figure 2). Click for the full size.</figcaption>
+    </figure>
+    <div class="bento bento--3">
+      <div class="card"><p class="cardlabel">Screen before training</p><p>Sampling the composed target costs a small fraction of training a student. An OPD student learns to reproduce its target, so the samples preview it.</p>
+        <a class="ev" data-href-file="scripts/sd3/select_gamma.py" href="#">scripts/sd3/select_gamma.py</a></div>
+      <div class="card"><p class="cardlabel">Published models as teachers</p><p>Any model on the backbone can be a teacher, including a published student, without its training data or rewards.</p>
+        <a class="ev" data-href-file="scripts/sd3/compose_sample.py" href="#">scripts/sd3/compose_sample.py</a></div>
+      <div class="card"><p class="cardlabel">Additive composition is not exact</p><p>It is exact only in special cases, so the safe weights depend on the teacher set and its guidance scale.</p>
+        <a class="ev" data-href-file="docs/reproduce.md" href="#">docs/reproduce.md</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--alt" id="start" aria-labelledby="start-h">
+  <div class="wrap">
+    <p class="eyebrow"><span>02</span>Start</p>
+    <h2 class="sh__h" id="start-h">Run the tests and the toy study on a CPU.</h2>
+    <p class="sh__lead">The GPU pipeline has its own environments; see the setup page in the repository.</p>
+    <div class="bento bento--2">
+      <div class="term">
+        <span class="term__k">For you</span>
+        <button type="button" class="tbtn" data-copy="cmd-start" aria-label="Copy the commands">copy</button>
+<pre class="term__body" id="cmd-start"><code>git clone https://github.com/ORG/composeopd &amp;&amp; cd composeopd
+bash scripts/setup_main_env.sh
+.venv/bin/python -m pytest -q tests
+.venv/bin/python scripts/toy/run_gauss_compose.py --out runs/toy/toy_gauss_compose</code></pre>
+      </div>
+      <div class="term">
+        <span class="term__k">For your agent</span>
+        <button type="button" class="tbtn" data-copy="cmd-agent" aria-label="Copy the instruction">copy</button>
+<pre class="term__body" id="cmd-agent"><code>Reproduce the toy study of Section 3 of github.com/ORG/composeopd. Follow docs/reproduce.md and report each number against the paper.</code></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="results" aria-labelledby="results-h">
+  <div class="wrap">
+    <p class="eyebrow"><span>03</span>Results</p>
+    <h2 class="sh__h" id="results-h">The composed student has the highest OCR accuracy in the table, and a judge prefers it to each published model.</h2>
+    <p class="sh__lead">All five models on the test prompts, under one protocol. Bold marks the highest value of each column.</p>
+    <div class="tblwrap" data-table="main"></div>
+    <p class="note">Evidence: <a class="ev" data-href-file="results/main_table.json" href="#">results/main_table.json</a></p>
+    <div class="card judge">
+      <p class="cardlabel">Held-out judge</p>
+      <p>Win rate of ComposeOPD against each published model, judged by Qwen3-VL-32B on the test prompts (0.5 is a tie). The win rates range from <span data-v="judge_min"></span> to <span data-v="judge_max"></span>.</p>
+      <ul class="judge__list" data-judge></ul>
+    </div>
+
+    <h3 class="sec3" id="preview">The screen previews the trained students</h3>
+    <p class="sh__lead">Each comparison pairs a change of Γ measured on the sampled teachers with the same change measured on the trained students.</p>
+    <figure class="card fig">
+      <a href="media/preview.png"><img src="media/preview.png" alt="Figure 5 of the paper. Two scatter plots of the change measured on composed teachers against the same change in the trained students. (a) Image-quality rewards. (b) GenEval and OCR accuracy."></a>
+      <figcaption>Changes measured on composed teachers against the same changes in the trained students (paper Figure 5): (a) image-quality rewards, Spearman <span data-v="quality"></span> over <span data-v="nQuality"></span> cells; (b) GenEval and OCR, Spearman <span data-v="accuracy"></span> over <span data-v="nAccuracy"></span> cells. Click for the full size.</figcaption>
+    </figure>
+    <p class="note">Spearman <span data-v="spearman"></span> over <span data-v="nComparisons"></span> comparisons of <span data-v="nChanges"></span> distinct changes of Γ; the image-quality rewards alone, <span data-v="quality"></span>; <span data-v="prospective"></span> on the <span data-v="nProspective"></span> compositions trained after the rule was fixed.
+      Evidence: <a class="ev" data-href-file="results/preview_summary.json" href="#">results/preview_summary.json</a></p>
+  </div>
+</section>
+
+<section class="sec sec--alt" id="samples" aria-labelledby="samples-h">
+  <div class="wrap">
+    <p class="eyebrow"><span>04</span>Samples</p>
+    <h2 class="sh__h" id="samples-h">Samples from the test prompts, one row per prompt.</h2>
+    <figure class="card fig">
+      <a href="media/samples.webp"><img src="media/samples.webp" alt="Figure 6 of the paper. Samples from four test sets (rows: GenEval, OCR, PickScore, DrawBench) for five models (columns) on the same prompt and noise. The last column, framed in red, is ComposeOPD."></a>
+      <figcaption>Unselected samples: the first prompt of each test set, with the same noise in each row (paper Figure 6). The framed column is ComposeOPD, composed from Self-OPD and the DiffusionOPD teachers. Click for the full size.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="cite" aria-labelledby="cite-h">
+  <div class="wrap">
+    <p class="eyebrow"><span>05</span>Cite</p>
+    <h2 class="sh__h" id="cite-h">Cite the manuscript.</h2>
+    <div class="term">
+      <button type="button" class="tbtn" data-copy="bibtex" aria-label="Copy BibTeX">copy</button>
+<pre class="term__body" id="bibtex"><code data-bib></code></pre>
+    </div>
+    <p class="note">The same information is in the repository's <a class="ev" data-href-file="CITATION.cff" href="#">CITATION.cff</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a data-href="repoUrl" href="#">GitHub</a> · <a href="#method">Method</a> · <a href="#results">Results</a> · <a href="#cite">Cite</a> ·
+    License: not yet chosen · Data from commit <code data-v="commit"></code>
+  </div>
+</footer>
+
+<script src="data/results.js"></script>
+<script src="data/preview.js"></script>
+<script src="data/facts.js"></script>
+<script src="data/cite.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

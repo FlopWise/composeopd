@@ -1,0 +1,32 @@
+{
+ "source": "Section 4.2 of the paper (sec/4_exp.tex): preview of trained students by sampling the composed teacher.",
+ "comparisons": {
+  "spearman": 0.854,
+  "ci95": [
+   0.765,
+   0.922
+  ],
+  "n_comparisons": 49,
+  "n_distinct_changes": 28,
+  "sign_agreement": "165 of 174"
+ },
+ "image_quality": {
+  "spearman": 0.94,
+  "n_cells": 213,
+  "note": "four quality rewards"
+ },
+ "accuracy": {
+  "spearman": 0.55,
+  "n_cells": 38,
+  "note": "GenEval and OCR"
+ },
+ "prospective": {
+  "spearman": 0.98,
+  "ci95": [
+   0.91,
+   0.99
+  ],
+  "rows": 8,
+  "note": "eight rows probed but never trained, setting 2, 2 seeds"
+ }
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+type: software
+title: "ComposeOPD: Composing Diffusion Teachers and Published Students, Screened Before Training"
+authors:
+  - family-names: Li
+    given-names: Runguo
+    affiliation: University of Illinois Urbana-Champaign
+repository-code: "https://github.com/ORG/composeopd"
+keywords:
+  - diffusion models
+  - on-policy distillation
+  - model composition
+  - text-to-image

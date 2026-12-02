@@ -1,0 +1,12 @@
+# generated or downloaded, never committed
+.venv*/
+models/
+runs/
+.cache/
+site/dist/
+site/home/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.DS_Store
