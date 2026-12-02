@@ -99,6 +99,15 @@ a:hover { color: var(--acc-d); }
 .judge { margin-top: 1.5rem; }
 .judge__list { margin: .75rem 0 0; padding-left: 1.2rem; color: var(--mid); }
 
+/* table of contents under the hero */
+.toc { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin: 0 0 2rem; }
+.toc a { color: var(--ink-2); text-decoration: none; font-size: .9375rem; padding: .3rem 0; border-bottom: 1px solid transparent; }
+.toc a:hover { border-bottom-color: var(--acc); color: var(--ink); }
+.toc span { font: 600 .75rem/1 var(--mono); color: var(--acc); margin-right: .35rem; }
+.ack { margin: 0; padding: 0; list-style: none; display: grid; gap: .6rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ack li { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-2); padding: .75rem 1rem; color: var(--mid); font-size: .9375rem; }
+.ack b { color: var(--ink); }
+
 /* the page's own content boxes */
 .foot { border-top: 1px solid var(--line); padding: 2rem 0; font-size: .875rem; color: var(--soft); }
 .foot a { color: var(--mid); }
@@ -106,7 +115,7 @@ code { font: 400 .875em var(--mono); }
 
 /* narrow screens */
 @media (max-width: 860px) {
-  .pillars, .bento--2, .bento--3 { grid-template-columns: 1fr; }
+  .pillars, .bento--2, .bento--3, .ack { grid-template-columns: 1fr; }
   .nav__links { display: none; }
   .hero { padding-top: 2.25rem; }
   .sec { padding: 3rem 0; }

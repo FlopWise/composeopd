@@ -8,10 +8,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="ComposeOPD">
 <meta property="og:description" content="Distill one student from every model on a diffusion backbone, with the mix screened before training.">
-<meta property="og:image" content="media/teaser.png">
+<meta property="og:url" content="https://lirunguo.github.io/composeopd/">
+<meta property="og:image" content="https://lirunguo.github.io/composeopd/media/teaser.png">
+<link rel="canonical" href="https://lirunguo.github.io/composeopd/">
 <link rel="icon" type="image/svg+xml" href="brand/favicon.svg">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.replace('no-js', 'js');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "@id": "https://lirunguo.github.io/composeopd/#software", "name": "ComposeOPD", "codeRepository": "https://github.com/LiRunGuo/composeopd", "license": "https://www.apache.org/licenses/LICENSE-2.0", "programmingLanguage": "Python", "url": "https://lirunguo.github.io/composeopd/", "author": [{"@type": "Person", "name": "Runguo Li"}]}, {"@type": "ScholarlyArticle", "headline": "ComposeOPD: Composing Diffusion Teachers and Published Students, Screened Before Training", "author": [{"@type": "Person", "name": "Runguo Li"}], "datePublished": "2026", "url": "https://lirunguo.github.io/composeopd/", "abstract": "ComposeOPD distills a composed target built from the models on one diffusion backbone and screens the composition weights by sampling before any training.", "isPartOf": {"@id": "https://lirunguo.github.io/composeopd/#software"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -45,6 +48,9 @@
       <li><b data-v="prospective"></b> on <span data-v="nProspective"></span> compositions trained after the screen was fixed</li>
       <li><b data-v="ours_ocr"></b> OCR accuracy, the highest of the <span data-v="nModels"></span> models in the results table</li>
     </ol>
+    <nav class="toc" aria-label="On this page">
+      <a href="#method"><span>01</span>Method</a><a href="#start"><span>02</span>Start</a><a href="#results"><span>03</span>Results</a><a href="#samples"><span>04</span>Samples</a><a href="#release"><span>05</span>Release</a><a href="#acknowledgements"><span>06</span>Acknowledgements</a><a href="#cite"><span>07</span>Cite</a>
+    </nav>
     <figure class="hero__fig">
       <a href="media/teaser.png"><img src="media/teaser.png" alt="Figure 1 of the paper. (a) The composed target and its weights in Γ, selected before training. (b) The composed student against published OPD students: PickScore on PickScore prompts against the mean of GenEval and OCR accuracy, with the judge win rate of each model in brackets."></a>
       <figcaption>Figure 1 of the paper. Click for the full size.</figcaption>
@@ -126,7 +132,7 @@ bash scripts/setup_main_env.sh
       <a href="media/preview.png"><img src="media/preview.png" alt="Figure 5 of the paper. Two scatter plots of the change measured on composed teachers against the same change in the trained students. (a) Image-quality rewards. (b) GenEval and OCR accuracy."></a>
       <figcaption>Changes measured on composed teachers against the same changes in the trained students (paper Figure 5): (a) image-quality rewards, Spearman <span data-v="quality"></span> over <span data-v="nQuality"></span> cells; (b) GenEval and OCR, Spearman <span data-v="accuracy"></span> over <span data-v="nAccuracy"></span> cells. Click for the full size.</figcaption>
     </figure>
-    <p class="note">Spearman <span data-v="spearman"></span> over <span data-v="nComparisons"></span> comparisons of <span data-v="nChanges"></span> distinct changes of Γ; the image-quality rewards alone, <span data-v="quality"></span>; <span data-v="prospective"></span> on the <span data-v="nProspective"></span> compositions trained after the rule was fixed.
+    <p class="note">Spearman <span data-v="spearman"></span> over <span data-v="nComparisons"></span> comparisons of <span data-v="nChanges"></span> distinct changes of Γ; <span data-v="quality"></span> for the image-quality rewards alone; <span data-v="prospective"></span> on the <span data-v="nProspective"></span> compositions trained after the rule was fixed.
       Evidence: <a class="ev" data-href-file="results/preview_summary.json" href="https://github.com/LiRunGuo/composeopd/blob/main/results/preview_summary.json">results/preview_summary.json</a></p>
   </div>
 </section>
@@ -142,9 +148,42 @@ bash scripts/setup_main_env.sh
   </div>
 </section>
 
+<section class="sec" id="release" aria-labelledby="release-h">
+  <div class="wrap">
+    <p class="eyebrow"><span>05</span>Release</p>
+    <h2 class="sh__h" id="release-h">What is released, and what is planned.</h2>
+    <p class="sh__lead">The code and the summary results are in the repository. The composed student and the per-cell probe values are planned with the paper.</p>
+    <div class="bento bento--3">
+      <div class="card"><p class="cardlabel">Code</p><p>Training, sampling, scoring and the toy study. Apache-2.0, with the environments pinned by lock files.</p>
+        <a class="ev" data-href="repoUrl" href="https://github.com/LiRunGuo/composeopd">github.com/LiRunGuo/composeopd</a></div>
+      <div class="card"><p class="cardlabel">Results</p><p>The table of this page and the screening summary, with their sources.</p>
+        <a class="ev" data-href-file="results/main_table.json" href="https://github.com/LiRunGuo/composeopd/blob/main/results/main_table.json">results/main_table.json</a></div>
+      <div class="card"><p class="cardlabel">Composed student and per-cell probe values · planned</p><p>Released with the paper. Until then the page reports the summary numbers only.</p>
+        <a class="ev" data-href-file="docs/reproduce.md" href="https://github.com/LiRunGuo/composeopd/blob/main/docs/reproduce.md">docs/reproduce.md</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--alt" id="acknowledgements" aria-labelledby="ack-h">
+  <div class="wrap">
+    <p class="eyebrow"><span>06</span>Acknowledgements</p>
+    <h2 class="sh__h" id="ack-h">Built on public models, code and evaluators.</h2>
+    <p class="sh__lead">The training code adapts DiffusionOPD. The teachers and baselines are published OPD students, and the scores come from public reward models, detectors and a VLM judge.</p>
+    <ul class="ack">
+      <li><b>DiffusionOPD</b>, on-policy distillation for diffusion models; the training code in <code>opd/</code> is adapted from it (Apache-2.0).</li>
+      <li><b>Flow-GRPO</b>, the reward experts of the first setting.</li>
+      <li><b>Self-OPD</b>, <b>DreOPD</b> and <b>Flow-OPD</b>, the published students used as teachers and baselines.</li>
+      <li><b>Stable Diffusion 3.5 Medium</b>, the shared backbone.</li>
+      <li><b>GenEval</b>, <b>PickScore</b>, <b>HPSv2.1</b>, <b>ImageReward</b>, <b>UnifiedReward</b>, <b>DeQA-Score</b> and <b>DINOv2</b>, the scorers and the diversity features.</li>
+      <li><b>Qwen3-VL</b>, the held-out judge and the second text reader.</li>
+      <li><b>Hugging Face Diffusers</b> and <b>PEFT</b>, the libraries the code runs on.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="sec" id="cite" aria-labelledby="cite-h">
   <div class="wrap">
-    <p class="eyebrow"><span>05</span>Cite</p>
+    <p class="eyebrow"><span>07</span>Cite</p>
     <h2 class="sh__h" id="cite-h">Cite the manuscript.</h2>
     <div class="term">
       <button type="button" class="tbtn" data-copy="bibtex" aria-label="Copy BibTeX">copy</button>
