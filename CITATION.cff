@@ -5,7 +5,28 @@ title: "ComposeOPD: Composing Diffusion Teachers and Published Students, Screene
 authors:
   - family-names: Li
     given-names: Runguo
-    affiliation: University of Illinois Urbana-Champaign
+    affiliation: University of Illinois at Urbana-Champaign
+  - family-names: Chen
+    given-names: Yueqianji
+    affiliation: Durham University
+  - family-names: Huang
+    given-names: Junjie
+    affiliation: University of Science and Technology of China
+  - family-names: Lu
+    given-names: Dezhen
+    affiliation: Eberhard-Karls-Universität Tübingen
+  - family-names: Shen
+    given-names: Hechuan
+    affiliation: Wuhan University
+  - family-names: Xiao
+    given-names: Xi
+    affiliation: University of Alabama at Birmingham
+  - family-names: Chen
+    given-names: Ruiqi
+    affiliation: University of Michigan
+  - family-names: Wuwu
+    given-names: Qingpo
+    affiliation: Peking University
 repository-code: "https://github.com/FlopWise/composeopd"
 license: Apache-2.0
 keywords:

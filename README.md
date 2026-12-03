@@ -75,7 +75,7 @@ from this repository.
 ```bibtex
 @misc{li2026composeopd,
   title  = {ComposeOPD: Composing Diffusion Teachers and Published Students, Screened Before Training},
-  author = {Runguo Li},
+  author = {Runguo Li and Yueqianji Chen and Junjie Huang and Dezhen Lu and Hechuan Shen and Xi Xiao and Ruiqi Chen and Qingpo Wuwu},
   year   = {2026},
   note   = {Manuscript},
   url    = {https://github.com/FlopWise/composeopd}
